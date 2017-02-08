@@ -1,0 +1,1 @@
+We talked about what kind of technologies we're going to use and the result is Java and we are still trying to decide whether to use JDBC or JPA.
