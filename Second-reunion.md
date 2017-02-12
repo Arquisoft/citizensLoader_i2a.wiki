@@ -1,0 +1,3 @@
+- We talked to the other group and they agreed about the technologies, so we used JPA and Java
+- We distributed the work: Carla will do the parser and will make the code accepting data from different inputs, Sara will do all the things that have to do with the database (save the data to the db and create the mapper classes) and Claudia will create the log and the personal letters
+-We created issues regarding all of this topics and assigned them to the ones who have to do it
